@@ -13,6 +13,16 @@ API RESTful desenvolvida em Java utilizando **Spring Boot** e **MongoDB** (banco
 
 ---
 
+## Sobre o Projeto
+
+Esta aplicação é uma **API RESTful** de uma rede social simplificada (usuários, postagens e comentários) desenvolvida em **Java com Spring Boot e MongoDB**, criada durante o curso de Java e Orientação a Objetos do Prof. Nélio Alves.
+
+O foco principal do projeto é demonstrar na prática a modelagem orientada a documentos em um banco **NoSQL**, aplicando o equilíbrio entre **documentos aninhados** (como autores resumidos e comentários dentro de cada post) e **referências entre coleções** (`@DBRef`), além de consultas personalizadas e tratamento padronizado de exceções.
+
+---
+
+## Como Funciona na Prática
+
 ##  Arquitetura do Projeto
 O projeto segue estritamente os padrões de separação de responsabilidades em camadas:
 * **Resource (Controller):** Camada de exposição dos endpoints REST (`/users`, `/posts`).

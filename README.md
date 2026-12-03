@@ -61,7 +61,7 @@ O projeto segue estritamente os padrões de separação de responsabilidades em 
 ### Passo a passo:
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/nome-do-repositorio.git](https://github.com/SEU-USUARIO/nome-do-repositorio.git)
+   git clone [https://github.com/lucianogsathler1/projeto-mongo] // (https://github.com/lucianogsathler1/projeto-mongo))
 2. Abra o projeto na sua IDE (como projeto Maven).
 
 3. Certifique-se de que o MongoDB está ativo na sua máquina.
